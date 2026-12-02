@@ -10,6 +10,15 @@
       "Base",
     ],
   },
+  "packages": [
+    {
+      "kind": "remote",
+      "repository": "https://github.com/huybuidac/SwiftUIFontIcon",
+      "version": {
+        "up-to-next-major-version": "2.1.0",
+      },
+    },
+  ],
   "files": [
     { "kind": "folder", "path": "DCExpenseTracker", "target-membership": [ "DCExpenseTracker" ] },
     {
@@ -30,6 +39,13 @@
         "compile-sources",
         "frameworks",
         "resources",
+      ],
+      "package-product-members": [
+        {
+          "package": "SwiftUIFontIcon",
+          "product-name": "SwiftUIFontIcon",
+          "build-phase": { "build-phase": "frameworks" },
+        },
       ],
       "build-settings": {
         "CODE_SIGN_STYLE": "Automatic",
