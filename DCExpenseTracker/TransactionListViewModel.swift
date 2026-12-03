@@ -14,10 +14,10 @@ final class TransactionListViewModel: ObservableObject {
     private var cancellables = Set<AnyCancellable>()
     
     init() {
-        getTransactions()
+        getTransactions2()
     }
     
-    func getTransactions() {
+    func getTransactions1() {
         // original url: https://designcode.io/data/transactions.json
         guard let url = URL(string: "https://gist.githubusercontent.com/iOSdvlprK/3fa8172685eb7be4fcd58ed5fb0d7a1b/raw/transactions.json") else {
             print("Invalid URL")
@@ -46,5 +46,19 @@ final class TransactionListViewModel: ObservableObject {
                 self?.transactions = result
             }
             .store(in: &cancellables)
+    }
+    
+    func getTransactions2() {
+        guard let url = Bundle.main.url(forResource: "transactions", withExtension: "json") else {
+            print("transactions.json is missing from the app target")
+            return
+        }
+
+        do {
+            let data = try Data(contentsOf: url)
+            transactions = try JSONDecoder().decode([Transaction].self, from: data)
+        } catch {
+            print(error)
+        }
     }
 }
