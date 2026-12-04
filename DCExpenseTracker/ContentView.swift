@@ -7,6 +7,8 @@ struct ContentView: View {
                 VStack(alignment: .leading, spacing: 24) {
                     Text("Overview")
                         .font(.title2.weight(.bold))
+                    
+                    RecentTransactionList()
                 }
                 .padding()
                 .frame(maxWidth: .infinity)
@@ -25,5 +27,12 @@ struct ContentView: View {
 }
 
 #Preview {
+    let transactionListVM: TransactionListViewModel = {
+        let transactionListVM = TransactionListViewModel()
+        transactionListVM.transactions = transactionListPreviewData
+        return transactionListVM
+    }()
+    
     ContentView()
+        .environmentObject(transactionListVM)
 }

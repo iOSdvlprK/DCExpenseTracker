@@ -14,7 +14,7 @@ final class TransactionListViewModel: ObservableObject {
     private var cancellables = Set<AnyCancellable>()
     
     init() {
-        getTransactions2()
+        getTransactions1()
     }
     
     func getTransactions1() {
