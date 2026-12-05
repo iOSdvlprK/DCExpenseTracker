@@ -17,6 +17,12 @@
       "version": {
         "up-to-next-major-version": "2.1.0",
       },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/apple/swift-collections.git",
+      "version": {
+        "up-to-next-major-version": "1.7.7",
+      },
     },
   ],
   "files": [
@@ -44,6 +50,10 @@
         {
           "package": "SwiftUIFontIcon",
           "product-name": "SwiftUIFontIcon",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "swift-collections",
+          "product-name": "Collections",
           "build-phase": { "build-phase": "frameworks" },
         },
       ],
