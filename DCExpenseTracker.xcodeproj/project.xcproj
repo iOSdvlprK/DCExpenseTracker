@@ -23,6 +23,12 @@
       "version": {
         "up-to-next-major-version": "1.7.7",
       },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/AppPear/Chartview",
+      "version": {
+        "version": "2.0.0",
+      },
     },
   ],
   "files": [
@@ -48,6 +54,10 @@
       ],
       "package-product-members": [
         {
+          "package": "Chartview",
+          "product-name": "SwiftUICharts",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
           "package": "SwiftUIFontIcon",
           "product-name": "SwiftUIFontIcon",
           "build-phase": { "build-phase": "frameworks" },

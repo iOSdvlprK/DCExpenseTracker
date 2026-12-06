@@ -1,6 +1,15 @@
 {
-  "originHash" : "dd1f5f363e93dafc85132c24359670bc82e5bfe22490203d4d4f98d4f1a81600",
+  "originHash" : "2fc62fc2af8e571b5c5824d41bf4acdfbd4f9716376ae792b8314fb5d936ec5a",
   "pins" : [
+    {
+      "identity" : "chartview",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppPear/Chartview",
+      "state" : {
+        "revision" : "2a1572430eacc31311a9b23d7dfa1e9cf9e49234",
+        "version" : "2.0.0"
+      }
+    },
     {
       "identity" : "swift-collections",
       "kind" : "remoteSourceControl",
